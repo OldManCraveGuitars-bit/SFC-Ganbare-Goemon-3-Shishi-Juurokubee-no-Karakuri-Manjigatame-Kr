@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/RELEASE_NOTES.md
+!/SHA256SUMS.txt
+!/docs/
+!/docs/screenshots/
+!/docs/screenshots/*.png
+!/patches/
+!/patches/Goemon3-KR-v0.9.ips
+!/licenses/
+!/licenses/*.txt
